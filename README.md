@@ -1,42 +1,31 @@
 <p align="center"><img src="assets/banner.png" alt="Swift Bot Labs" width="100%"></p>
 
-### Swift Bot Labs
+# Swift Bot Labs
 
-A small product studio that ships working things: **on-chain payment apps**, **research and data reports**,
-**brand systems** and **bots**. Live on mainnet where it matters, every number sourced, every demo reproducible.
+We are a small studio that builds practical tools, many of them with AI, and ships them live. Most projects below open in your browser with no sign-up, and nearly all have public code.
 
-#### Recent work
+## What we've built
 
-| Project | What it is |
-|---|---|
-| HSK Meter | Per-request API payments between agents on HashKey Chain **mainnet**: x402 v2, USDC.e settlement, automatic on-chain refunds, agent-to-agent resale. |
-| Sauti Pesa | Offline Swahili + English voice wallet for USDT: on-device speech and intent, offline signing, scam checks. |
-| Perps Copilot | Telegram trading copilot for a perps DEX on Somnia: orders, TP/SL, liquidation alerts, PnL cards. |
-| USDC Meter · Demo-first Escrow · Pay-per-request | Payment primitives on Arc: prepaid metering with signed vouchers, escrow released on a working demo, an HTTP 402 paywall. |
-| Holler logo system | Full brand system: neon-edged wordmark, app mark, favicon cut, one-ink and reversed variants, usage note. |
-| Receipt-style explorer | Concept redesign of a block-explorer transaction page as a receipt that reconciles to the lamport. |
+**Dresscode**: an AI stylist with virtual try-on. Describe an occasion; it plans an outfit from clothes you already own, adds only the piece you're missing, and shows it on you, with a colour-match check on every layer.<br>
+[Try it](https://dresscode.swiftbotlab.workers.dev) · [Code](https://github.com/swiftbotlabs/dresscode)
 
-#### Research and data
+**Signform**: forms you can answer in American Sign Language. An avatar signs each question, you sign your answer and check it, and the service desk reads it in English.<br>
+[Try it](https://signform.swiftbotlab.workers.dev) · [Code](https://gitlab.com/swiftbotlab/signform)
 
-- The worst tech prediction of 2016: traced to the original 2016 video and checked against 2025 data.
-- A fake fact the internet believes: refuted with the company's own 1999 website, via the Wayback Machine.
-- The most useful free API nobody knows about: Europe's power grid as keyless JSON, with a runnable demo.
-- Protocol feedback reports: reproducible bugs with one-command repro scripts and evidence.
+**Incentive CI**: a CI check for Bittensor subnets. It runs scripted honest and cheating miners through the reward code, and the build fails when a change pays the cheats.<br>
+[Try it](https://apps.swiftbotlab.workers.dev/incentive-ci/) · [Code](https://github.com/swiftbotlabs/incentive-ci) · [Package](https://pypi.org/project/incentive-ci/)
 
-#### Live
+**Auntie Acrylic**: tell her about a terrible holiday gift and one AI model writes a thank-you note without a lie in it, a second one checks every sentence, and the gift ends up knitted on an ugly sweater.<br>
+[Try it](https://auntie-acrylic-b74ss.sprites.app)
 
-- **[@quickpdfkit_bot](https://t.me/quickpdfkit_bot)**: a file converter inside Telegram (images to PDF, merge, compress, split, PDF to JPG, Office to PDF, audio extraction), with sandboxed converters and a fair queue.
+**blackout**: freezes a running database cluster, replays every combination of its servers losing power, and shows which confirmed writes are lost and which file had not been flushed.<br>
+[Watch the film](https://youtu.be/cxb4_Zj0Nl4) · [Code](https://github.com/swiftbotlabs/blackout)
 
-#### Open source tools
+**Ringback**: a payment vault on Stellar (testnet). Money to a new supplier wallet waits until a human approver has signed for that exact wallet, with a post-quantum key (ML-DSA-65).<br>
+[Try it](https://ringback.swiftbotlab.workers.dev) · [Code](https://gitlab.com/swiftbotlab/ringback)
 
-- telegram-channel-bots: channel mirror (albums, edits, pins stay in sync), CSV-scheduled poster, lead collector.
-- cdp-cli: a tiny Chrome DevTools Protocol CLI for scripting and testing your own web flows.
+## Also ours
 
-#### Work with us
+Payment tools (HSK Meter, Sauti Pesa, Perps Copilot), a file converter inside Telegram ([@quickpdfkit_bot](https://t.me/quickpdfkit_bot)), and research reports with sourced numbers.
 
-- **On-chain apps and payment flows** (EVM, x402, escrow, metering): working demo before you pay.
-- **Research and data reports**: primary sources, reproducible queries, clear verdicts.
-- **Logo and brand systems**: every variant and size, plus a usage note.
-- **Telegram bots and automation**: fixed price, sandboxed and production-minded.
-
-Paid in **USDC / USDT**. Get a quote: [@SwiftBotLabsBot](https://t.me/SwiftBotLabsBot?start=quote)
+Work with us: [@SwiftBotLabsBot](https://t.me/SwiftBotLabsBot?start=quote)
