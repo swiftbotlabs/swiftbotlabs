@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="Swift Bot Labs" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="Swift Bot Labs: practical tools, many of them with AI" width="100%"></p>
 
 # Swift Bot Labs
 
