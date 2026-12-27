@@ -114,4 +114,4 @@ Languages: Python, TypeScript, JavaScript, Rust, Solidity, Go, C, Gno, ObjectScr
 
 ## Have something that must work, or must not fail?
 
-[Tell us about it](https://t.me/SwiftBotLabsBot?start=quote) · [Telegram](https://t.me/swiftbotlabs) · [X](https://x.com/swiftbotlab) · [YouTube](https://www.youtube.com/@SwiftBotLabs) · [Instagram](https://www.instagram.com/swiftbotlabs/)
+[Tell us about it on Telegram](https://t.me/swiftbotlabs) · [X](https://x.com/swiftbotlab) · [YouTube](https://www.youtube.com/@SwiftBotLabs) · [Instagram](https://www.instagram.com/swiftbotlabs/)
