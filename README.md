@@ -8,6 +8,7 @@ We build software and then try to break it, across about twenty fields: database
 
 - **immudb** merged a repair for our report: a new server that lost its power in its first half minute did not start again. [Report](https://github.com/codenotary/immudb/issues/2190) · [Repair](https://github.com/codenotary/immudb/pull/2191)
 - **virtax**: seven faults reported, six of them gone in our own re-runs on 0.1.23. The heaviest had cost a database cluster 497 of 2,612 confirmed writes. [All seven](https://github.com/swiftbotlabs/blackout#what-it-found-in-virtax)
+- **A Bittensor subnet team** merged our incentive check into its own CI: scripted honest and cheating miners run against its scorer. [The pull request](https://github.com/AncungAulia/assay/pull/2)
 - **OpenWrt** corrected the version numbers in its software bills of materials after our report. [The change](https://github.com/openwrt/openwrt/commit/a09165fb9e27b5d684ce8ea7be900518ce5422d1)
 
 ## Databases, clusters and real-time systems
