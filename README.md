@@ -1,31 +1,36 @@
-<p align="center"><img src="assets/banner.png" alt="Swift Bot Labs: practical tools, many of them with AI" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="Swift Bot Labs: we find where critical systems fail, and prove it" width="100%"></p>
 
 # Swift Bot Labs
 
-We are a small studio that builds practical tools, many of them with AI, and ships them live. Most projects below open in your browser with no sign-up, and nearly all have public code.
+We test the systems that money and data depend on: databases, clusters, blockchains and the reward rules of open networks. We make them fail on purpose, show exactly why, and send the repair.
 
-## What we've built
+## What came of it
 
-**Dresscode**: an AI stylist with virtual try-on. Describe an occasion; it plans an outfit from clothes you already own, adds only the piece you're missing, and shows it on you, with a colour-match check on every layer.<br>
-[Try it](https://dresscode.swiftbotlab.workers.dev) · [Code](https://github.com/swiftbotlabs/dresscode)
+- **immudb** merged a repair for our report: a new server that lost its power in its first half minute did not start again. [Report](https://github.com/codenotary/immudb/issues/2190) · [Repair](https://github.com/codenotary/immudb/pull/2191)
+- **virtax**, a platform for virtual machines: seven faults reported, six of them gone in our own re-runs on 0.1.23. The heaviest had cost a database cluster 497 of 2,612 confirmed writes. [All seven](https://github.com/swiftbotlabs/blackout#what-it-found-in-virtax)
+- **OpenWrt** corrected the version numbers in its software bills of materials after our report. [The change](https://github.com/openwrt/openwrt/commit/a09165fb9e27b5d684ce8ea7be900518ce5422d1)
+- **Solana:** 41 of the 100 most-used programs can be upgraded with a single Ed25519 key, the kind of signature that a large quantum computer could forge. [The count and how to repeat it](https://github.com/swiftbotlabs/qready/blob/main/docs/readiness/count.md)
 
-**Signform**: forms you can answer in American Sign Language. An avatar signs each question, you sign your answer and check it, and the service desk reads it in English.<br>
-[Try it](https://signform.swiftbotlab.workers.dev) · [Code](https://gitlab.com/swiftbotlab/signform)
+## The work
 
-**Incentive CI**: a CI check for Bittensor subnets. It runs scripted honest and cheating miners through the reward code, and the build fails when a change pays the cheats.<br>
+**blackout** freezes a running database cluster at one instant, then cuts the power in every possible combination of its servers, with the real database. It shows which confirmed writes are gone and which file had not been flushed.<br>
+[Cut the power yourself](https://swiftbotlabs.github.io/blackout/) · [Code](https://github.com/swiftbotlabs/blackout) · [Film](https://youtu.be/cxb4_Zj0Nl4)
+
+**qready** reads the deployed code of a Solana program and finds the cryptography in it that a quantum computer would break, with the way out for each case. On 22 programs it had not seen before it found all 11 uses, with no false alarm; a later scan of 100 live programs turned up one, since fixed.<br>
+[Code](https://github.com/swiftbotlabs/qready) · [How we measured it](https://github.com/swiftbotlabs/qready/blob/main/docs/accuracy.md)
+
+**Incentive CI** attacks the reward code of a Bittensor subnet with honest and cheating miners, and stops the change that would pay the cheats.<br>
 [Try it](https://apps.swiftbotlab.workers.dev/incentive-ci/) · [Code](https://github.com/swiftbotlabs/incentive-ci) · [Package](https://pypi.org/project/incentive-ci/)
 
-**Auntie Acrylic**: tell her about a terrible holiday gift and one AI model writes a thank-you note without a lie in it, a second one checks every sentence, and the gift ends up knitted on an ugly sweater.<br>
-[Try it](https://auntie-acrylic-b74ss.sprites.app)
-
-**blackout**: freezes a running database cluster, replays every combination of its servers losing power, and shows which confirmed writes are lost and which file had not been flushed.<br>
-[Watch the film](https://youtu.be/cxb4_Zj0Nl4) · [Code](https://github.com/swiftbotlabs/blackout)
-
-**Ringback**: a payment vault on Stellar (testnet). Money to a new supplier wallet waits until a human approver has signed for that exact wallet, with a post-quantum key (ML-DSA-65).<br>
+**Ringback** is a payment vault on Stellar (testnet): money to a new supplier wallet moves only after a person has approved that exact wallet with a post-quantum signature (ML-DSA-65).<br>
 [Try it](https://ringback.swiftbotlab.workers.dev) · [Code](https://gitlab.com/swiftbotlab/ringback)
 
-## Also ours
+**Signform** lets people answer forms in American Sign Language: an avatar signs each question, the answer is signed back, and the service desk reads it in English.<br>
+[Try it](https://signform.swiftbotlab.workers.dev) · [Code](https://gitlab.com/swiftbotlab/signform)
 
-Payment tools (HSK Meter, Sauti Pesa, Perps Copilot), a file converter inside Telegram ([@quickpdfkit_bot](https://t.me/quickpdfkit_bot)), and research reports with sourced numbers.
+**Dresscode** plans an outfit from the clothes you own and shows it on you, with a colour check on every layer.<br>
+[Try it](https://dresscode.swiftbotlab.workers.dev) · [Code](https://github.com/swiftbotlabs/dresscode)
 
-Work with us: [@SwiftBotLabsBot](https://t.me/SwiftBotLabsBot?start=quote)
+## Have a system that must not fail?
+
+[Tell us about it](https://t.me/SwiftBotLabsBot?start=quote) · [Telegram](https://t.me/swiftbotlabs) · [X](https://x.com/swiftbotlab) · [YouTube](https://www.youtube.com/@SwiftBotLabs)
