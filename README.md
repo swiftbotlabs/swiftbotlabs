@@ -64,6 +64,7 @@ We build software and then try to break it, across about twenty fields: database
 - **[dark-factory](https://github.com/swiftbotlabs/dark-factory)**: four agents that build, serve and verify their own work
 - **[night-shift](https://github.com/swiftbotlabs/night-shift)**: a crew of AI agents that repairs a codebase overnight
 - **[flagsmith-flag-hygiene](https://github.com/swiftbotlabs/flagsmith-flag-hygiene)**: retires dead feature flags end to end, with a person signing off before production
+- **[auntie-acrylic](https://github.com/swiftbotlabs/auntie-acrylic)**: tell her about a terrible holiday gift: one model writes a thank-you note without a lie in it, a second checks every sentence, and the gift ends up knitted on an ugly sweater. [Try it](https://auntie-acrylic-b74ss.sprites.app)
 
 ## Data services and research tools
 
